@@ -1,8 +1,6 @@
-# Simulação Brute Force SMB — Laboratório (Simplificado)
+# Simulação Brute Force SMB — Laboratório
 
-**Curso:** Cibersegurança 2025 — Santander Brasil + DIO  
-**Autor:** Gabriel Lima 
-**Data:** 2025
+**Curso:** Cibersegurança 2025 — Santander Brasil + DIO 
 
 ## Aviso rápido
 Apenas para fins educativos em ambiente controlado. Não ataque sistemas sem permissão.
@@ -33,4 +31,3 @@ Apenas para fins educativos em ambiente controlado. Não ataque sistemas sem per
 - Não exponha SMB à internet.
 - Aplique políticas de bloqueio após várias tentativas falhas.
 - Faça auditorias regulares com listas maiores (ex.: SecLists).
-
